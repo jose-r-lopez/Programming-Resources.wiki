@@ -4,7 +4,6 @@ Welcome to the Programming-Resources wiki! This repository is maintained as a re
   <img width="250px" src="https://github.com/jose-r-lopez/Programming-Resources/blob/main/Screenshot_20220823-221956-299.png" />
 </p>
 
-
 The content is divided in the following sections (click to browse)
 
 - ⌨️ [Programming Languages](https://github.com/jose-r-lopez/Programming-Resources/wiki/1.-%E2%8C%A8%EF%B8%8F-Programming-Languages)
