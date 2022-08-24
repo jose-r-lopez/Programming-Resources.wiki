@@ -1,6 +1,6 @@
 Welcome to the Programming-Resources wiki! This repository is maintained as a reminder of my 18-year span as a Programming Teacher, before I fully moved to cybersecurity :).
 
-![TPP logo](https://github.com/jose-r-lopez/Programming-Resources/blob/main/Screenshot_20220823-221956-299.png =250x250)
+![TPP logo](https://github.com/jose-r-lopez/Programming-Resources/blob/main/Screenshot_20220823-221956-299.png | width=250)
 
 The content is divided in the following sections (click to browse)
 
