@@ -1,5 +1,7 @@
 Welcome to the Programming-Resources wiki! This repository is maintained as a reminder of my 18-year span as a Programming Teacher, before I fully moved to cybersecurity :).
 
+Now, this repository is maintained for my **Final Degree Project** students.
+
 <p align="center">
   <img width="250px" src="https://github.com/jose-r-lopez/Programming-Resources/blob/main/Screenshot_20220823-221956-299.png" />
 </p>
