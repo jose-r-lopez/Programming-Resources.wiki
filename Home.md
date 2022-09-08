@@ -3,7 +3,7 @@ Welcome to the Programming-Resources wiki! This repository is maintained as a re
 Now, this repository is maintained for my **Final Degree Project** students.
 
 <p align="center">
-  <img width="250px" src="https://github.com/jose-r-lopez/Programming-Resources/blob/main/Screenshot_20220823-221956-299.png" />
+  <img width="250px" src="https://github.com/jose-r-lopez/Programming-Resources/blob/main/cobrapy.png" />
 </p>
 
 This repository deals with software construction tools and techniques. For security-focused content (including software security) please check my **Security materials repository** at https://github.com/jose-r-lopez/SSI_Extra_Materials. For infrastructure construction techniques (focused on IaC), please check my **Infrastructure automation repository** at https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials.
